@@ -1,0 +1,14 @@
+{
+  "name": "geonex-panvel-local",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm start",
+    "test": "npm run build && node scripts/test.mjs && node scripts/test_demo.mjs && node scripts/test_usb.mjs && node scripts/test_local.mjs",
+    "start": "npm run build && node scripts/dev.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
